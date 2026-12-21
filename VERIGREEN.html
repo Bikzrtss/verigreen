@@ -505,8 +505,8 @@ section.band {
   gap: 6px;
   font-family: var(--font-mono);
   font-size: 0.70rem;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  text-transform: none;
   padding: 4px 10px;
   border-radius: 999px;
   border: 1px solid var(--line);
@@ -524,8 +524,8 @@ section.band {
   color: var(--ink);
   font-family: var(--font-mono);
   font-size: 0.76rem;
-  letter-spacing: 0.06em;
-  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  text-transform: none;
   padding: 10px 15px;
   border-radius: var(--radius-sm);
   cursor: pointer;
@@ -571,9 +571,9 @@ section.band {
   align-items: center;
 }
 .hero-brand-display {
-  font-size: clamp(1.92rem, 4.1vw, 3.8rem);
+  font-size: clamp(1.72rem, 3.35vw, 3.05rem);
   white-space: nowrap;
-  margin: 8px 0 8px;
+  margin: 8px 0 10px;
   display: block;
 }
 .hero-question {
@@ -637,10 +637,10 @@ section.band {
 .readout-chip span {
   display: block;
   font-family: var(--font-mono);
-  font-size: 0.64rem;
+  font-size: 0.65rem;
   color: var(--ink-dim);
-  text-transform: uppercase;
-  letter-spacing: 0.08em;
+  text-transform: none;
+  letter-spacing: 0.04em;
 }
 .readout-chip strong {
   font-family: var(--font-mono);
@@ -1121,6 +1121,7 @@ table.eng-table tbody tr:last-child td { border-bottom: 1.5px solid var(--ink); 
   transition: transform 0.25s ease;
 }
 [data-theme="light"] .crt-dock { background: rgba(20, 26, 30, 0.95); color: #eef4f1; }
+.crt-dock.minimized { width: 184px; }
 .crt-dock.minimized .crt-body { display: none; }
 .crt-head {
   display: flex;
@@ -2226,7 +2227,7 @@ footer.site-footer {
     <div>
       <strong style="font-family:var(--font-display); font-size:1.1rem; letter-spacing:0.08em;">VERIGREEN</strong>
       <p style="margin:6px 0 0;" data-i18n="footDesc">
-        Prototipe demonstrasi lokal luring untuk Insightnovation Essay Competition (IEC) ESCAPE UI 2026. Tidak dipublikasikan secara daring demi kepatuhan orisinalitas karya.
+        Prototipe demonstrasi interaktif untuk Insightnovation Essay Competition (IEC) ESCAPE UI 2026. Seluruh nilai metrik terhubung langsung pada audit Python 50.000 skenario.
       </p>
     </div>
     <div class="mono" style="font-size:0.76rem;">
@@ -2246,10 +2247,10 @@ footer.site-footer {
 </footer>
 
 <!-- Bottom-Right Compact Retro CRT Hydro-Oscilloscope -->
-<aside class="crt-dock" id="crtDock" aria-label="Mini Hydro Oscilloscope">
+<aside class="crt-dock minimized" id="crtDock" aria-label="Mini Hydro Oscilloscope">
   <div class="crt-head">
     <span>CRT HYDRO-SCOPE</span>
-    <button id="crtToggleBtn" type="button">−</button>
+    <button id="crtToggleBtn" type="button">+</button>
   </div>
   <div class="crt-body">
     <div class="crt-screen">
@@ -4372,7 +4373,7 @@ window.Verigreen3D = (function () {
       pas1Title: 'PASPOR ASET • PELENGKAP IHBI', pas1Body: 'Status hidrologi, vegetasi, sedimen, dan log bukti disajikan terpisah (bukan satu skor komposit) agar kerusakan ekologi tak pernah tersamar.',
       pas2Title: 'PEMISAHAN WEWENANG • PUPR & DLH', pas2Body: 'Youth Green Auditors menyusun bukti independen; PPK merutekan tiket bukaan/forebay ke Dinas PUPR serta media/vegetasi ke Dinas DLH.',
       pas3Title: 'PAGU LAB Rp2,60 JT • SDGs', pas3Body: '2 unit lab lengkap (ESP32, VL53L1X, ADS1115, 4 saksi, wadah, cincin uji) senilai Rp2.600.000. Mendukung SDGs 11.5, 13.1, 6.6, 15.9, 4.7 & 17.17.',
-      footDesc: 'Prototipe demonstrasi lokal luring untuk Insightnovation Essay Competition (IEC) ESCAPE UI 2026. Tidak dipublikasikan secara daring demi kepatuhan orisinalitas karya.',
+      footDesc: 'Prototipe demonstrasi interaktif untuk Insightnovation Essay Competition (IEC) ESCAPE UI 2026. Seluruh nilai metrik terhubung langsung pada audit Python 50.000 skenario.',
       footVerify: 'KETERLACAKAN KOMPUTASIONAL'
     },
     en: {
@@ -4443,7 +4444,7 @@ window.Verigreen3D = (function () {
       pas1Title: 'ASSET PASSPORT • IHBI COMPLEMENT', pas1Body: 'Hydrology, flora, sediment, and proof logs stay strictly separated (never a single composite score) so ecological decay cannot hide.',
       pas2Title: 'SEPARATION OF DUTIES • PUPR & DLH', pas2Body: 'Youth Green Auditors compile independent evidence; facility managers route curb/forebay tickets to PUPR and media/flora to DLH.',
       pas3Title: 'LAB BUDGET Rp2.60M • SDGs', pas3Body: '2 complete lab units (ESP32, VL53L1X, ADS1115, 4 witnesses, basins, ring kit) at Rp2,600,000. Supports SDGs 11.5, 13.1, 6.6, 15.9, 4.7 & 17.17.',
-      footDesc: 'Offline local interactive prototype for Insightnovation Essay Competition (IEC) ESCAPE UI 2026. Kept private to comply with originality rules.',
+      footDesc: 'Interactive engineering prototype for Insightnovation Essay Competition (IEC) ESCAPE UI 2026. All metrics trace directly to the 50,000-scenario Python audit.',
       footVerify: 'COMPUTATIONAL TRACEABILITY'
     }
   };

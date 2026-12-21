@@ -1,0 +1,902 @@
+<!DOCTYPE html>
+<html lang="id" data-theme="dark">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<meta name="description" content="VERIGREEN — Diagnosis Dua Saksi Aliran, Studio CAD 4D Taman Hujan, Small-Signal Bode Plot, 2D TEA Feasibility Envelope & Modul Bio-Harvest Fail-Safe (IEC ESCAPE UI 2026)." />
+<title>VERIGREEN — Diagnosis Dua Saksi Aliran &amp; Studio CAD 4D Taman Hujan</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;600;700&family=Space+Grotesk:wght@400;500;600;700&family=Syne:wght@700;800&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="./src/styles.css" />
+</head>
+<body>
+<div id="preloader" aria-hidden="true">
+<div class="pre-stripes"><span></span><span></span><span></span><span></span></div>
+<div class="pre-num" id="preNum">000%</div>
+<div class="pre-sub">VERIGREEN HYDRO-TELEMETRY WORKBENCH</div>
+</div>
+<div id="scrollBar"></div>
+<canvas id="brushCanvas" aria-hidden="true"></canvas>
+<header class="topbar">
+<a href="#top" class="brand">
+<span class="brand-mark" aria-hidden="true">
+<svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+<path d="M2 12L8 2L14 12H2Z" stroke="#c8ff2e" stroke-width="1.6"/>
+<circle cx="8" cy="9.2" r="2.1" fill="#00f0d4"/>
+</svg>
+</span>
+<span>
+<span class="brand-name">VERIGREEN</span>
+<span class="brand-tag" data-i18n="brandTag">AUDIT DUA SAKSI • REV 2.0</span>
+</span>
+</a>
+<nav aria-label="Primary Navigation">
+<ul class="nav-links">
+<li><a href="#paradox" class="odo-trigger" data-odo data-i18n="nav1">Paradoks</a></li>
+<li><a href="#revealTrack" class="odo-trigger" data-odo data-i18n="nav2">Urai 3D</a></li>
+<li><a href="#studio" class="odo-trigger" data-odo data-i18n="nav3">Studio 4D</a></li>
+<li><a href="#bode" class="odo-trigger" data-odo data-i18n="nav4">Bode &amp; Alur</a></li>
+<li><a href="#audit" class="odo-trigger" data-odo data-i18n="nav5">Audit &amp; Fisika</a></li>
+<li><a href="#economics" class="odo-trigger" data-odo data-i18n="nav6">Biaya &amp; Gerbang</a></li>
+<li><a href="#defense" class="odo-trigger" data-odo data-i18n="nav7">Sidang Juri</a></li>
+</ul>
+</nav>
+<div class="nav-controls">
+<button id="brushToggle" class="ctrl-pill on" type="button" aria-pressed="true">
+<span class="ctrl-dot"></span>
+<span data-i18n="brushOn">Kuas: Aktif</span>
+</button>
+<button id="langToggle" class="ctrl-pill" type="button">ID / EN</button>
+<button id="themeToggle" class="ctrl-pill" type="button" data-i18n="themeBtn">Gelap</button>
+<button id="menuBtn" class="menu-btn" type="button" aria-label="Menu">MENU</button>
+</div>
+</header>
+<div id="mobileDrawer" class="mobile-drawer" aria-label="Mobile Navigation">
+<a href="#paradox" data-i18n="nav1">Paradoks</a>
+<a href="#revealTrack" data-i18n="nav2">Urai 3D</a>
+<a href="#studio" data-i18n="nav3">Studio 4D</a>
+<a href="#bode" data-i18n="nav4">Bode &amp; Alur</a>
+<a href="#audit" data-i18n="nav5">Audit &amp; Fisika</a>
+<a href="#economics" data-i18n="nav6">Biaya &amp; Gerbang</a>
+<a href="#defense" data-i18n="nav7">Sidang Juri</a>
+</div>
+<main id="top">
+<section id="paradox" class="hero">
+<div class="wrap">
+<div class="hero-grid">
+<div>
+<div class="sec-kicker">
+<span class="stripe-mini"></span>
+<span data-i18n="heroKicker">IEC ESCAPE UI 2026 • SUBTEMA NATURE-BASED SOLUTION</span>
+</div>
+<h1 class="hero-brand-display ghost-4d nothin-touch" data-nothin>VERIGREEN</h1>
+<p class="hero-question nothin-touch" data-nothin data-i18n="heroQ">
+Dua taman kering. Airnya ke mana?
+</p>
+<p class="hero-sub" data-i18n="heroSub">
+Taman hujan pertama kering karena air meresap sempurna. Taman kedua tampak sama keringnya karena bukaan salurannya tersumbat sehingga 70% limpasan lolos ke jalan. VERIGREEN memadukan diagnosis dua saksi aliran, koreksi saturasi bertingkat (M4a), analisis Bode hidrologis, dan gerbang pemulihan ekologis 3-status.
+</p>
+<div class="hero-actions">
+<a href="#studio" class="btn primary" data-i18n="heroCta1">Buka Studio CAD 4D</a>
+<a href="#bode" class="btn" data-i18n="heroCta2">Uji Bode Plot &amp; M4a</a>
+<a href="#economics" class="btn" data-i18n="heroCta3">Simulator Biaya &amp; LCC</a>
+</div>
+<div class="mono" style="font-size:0.74rem; color:var(--ink-dim); display:flex; flex-wrap:wrap; gap:14px;">
+<span>TIM A A A ANOOOOO • TEKNIK KOMPUTER UB</span>
+<span data-i18n="heroCaveat">DATA SINTETIS TERVERIFIKASI • PARITAS PYTHON–JS</span>
+</div>
+</div>
+<div class="card paradox-stage">
+<div style="display:flex; justify-content:space-between; align-items:center; gap:8px; margin-bottom:10px; flex-wrap:wrap;">
+<span class="badge lime" data-i18n="heroStageBadge">DEMONSTRASI PARADOKS DUA TAMAN</span>
+<span class="mono" id="heroVerdictBadge" style="font-size:0.72rem; color:var(--cyan);">M3/M4a: WAJAR</span>
+</div>
+<div class="paradox-tabs" role="tablist">
+<button class="btn active" data-garden="healthy" data-i18n="condHealthy">Sehat (η=1,0)</button>
+<button class="btn danger" data-garden="bypass" data-i18n="condBypass">Bypass Inlet (η=0,3)</button>
+<button class="btn" data-garden="clog" data-i18n="condClog">Media Lambat (K=15)</button>
+<button class="btn danger" data-garden="both" data-i18n="condBoth">Gangguan Gabungan</button>
+</div>
+<div class="paradox-canvas-wrap">
+<canvas id="heroGardenCanvas"></canvas>
+</div>
+<div class="paradox-readout">
+<div class="readout-chip">
+<span data-i18n="rdM1">Vonis M1 (Tinggi Air)</span>
+<strong id="rdM1Val">Tahan / Aman</strong>
+</div>
+<div class="readout-chip">
+<span data-i18n="rdM4">Vonis M4a (Bertingkat)</span>
+<strong id="rdM4Val" style="color:var(--lime);">Terverifikasi Wajar</strong>
+</div>
+<div class="readout-chip">
+<span data-i18n="rdRunoff">Lolos ke Jalan (3.400 L)</span>
+<strong id="rdRunoffVal">1.300 L (acuan)</strong>
+</div>
+</div>
+</div>
+</div>
+<div class="kpi-strip">
+<div class="kpi-box">
+<div class="kpi-label" data-i18n="kpi1Lbl">Audit Komputasional 5-Benih</div>
+<div class="kpi-val mono" data-scramble="50.000">50.000</div>
+<div class="kpi-note" data-i18n="kpi1Note">Skenario sintetis independen • galat massa maks 2,73×10⁻¹² L</div>
+</div>
+<div class="kpi-box">
+<div class="kpi-label" data-i18n="kpi2Lbl">Luput Khusus Inlet (M1 → M3 → M4a)</div>
+<div class="kpi-val mono" data-scramble="85,1 → 30,9%">85,1 → 30,9%</div>
+<div class="kpi-note" data-i18n="kpi2Note">Koreksi saturasi Ψₕ tanpa sensor baru; target durasi M4b 5,8%</div>
+</div>
+<div class="kpi-box">
+<div class="kpi-label" data-i18n="kpi3Lbl">Titik Impas Biaya (Prevalensi 10%)</div>
+<div class="kpi-val mono" data-scramble="0,49× C_FP">0,49× C_FP</div>
+<div class="kpi-note" data-i18n="kpi3Note">M4a jauh lebih hemat dibanding M3 (3,29×) • PPV 2-dari-3: 74,0%</div>
+</div>
+<div class="kpi-box">
+<div class="kpi-label" data-i18n="kpi4Lbl">TCO 5 Tahun &amp; Panen Bio-Harvest</div>
+<div class="kpi-val mono" data-scramble="Rp19,95 jt">Rp19,95 jt</div>
+<div class="kpi-note" data-i18n="kpi4Note">Hemat 41,3%–44,6% (LCC Rp17,74 jt) • panen ~40,5 m³/th non-minum</div>
+</div>
+</div>
+</div>
+</section>
+<section id="revealTrack">
+<div class="reveal-sticky">
+<div class="retro-ribbon" id="retroRibbon" aria-hidden="true">
+<i></i><i></i><i></i><i></i>
+</div>
+<div class="wrap">
+<div class="reveal-grid">
+<div>
+<div class="sec-kicker">
+<span class="stripe-mini"></span>
+<span data-i18n="revKicker">SEKUENS GULIR KINETIK • ANATOMI SPLIT-HEAD</span>
+</div>
+<div class="reveal-telemetry-bar">
+<span>PROGRES URAI</span>
+<div class="reveal-progress-track"><div class="reveal-progress-fill" id="revFill"></div></div>
+<span id="revPct">000%</span>
+<span id="revAngle">ORBIT 000°</span>
+</div>
+<h2 class="reveal-headline" id="scrollLitHeadline" data-i18n="revHeadline">
+Satu modul kering di luar genangan, dua saksi menjaga pintu masuk air, empat lapis verifikasi menjaga ekosistem kota.
+</h2>
+<div class="beat-list" id="beatList">
+<div class="beat-item active" data-beat="0">
+<strong data-i18n="b0Title">01 • SAKSI HULU &amp; HILIR BERTUDUNG ANTI-HUJAN</strong>
+<p data-i18n="b0Desc">Membandingkan keberadaan aliran sebelum dan sesudah bukaan kanstin agar bypass terdeteksi saat cekungan tampak kering.</p>
+</div>
+<div class="beat-item" data-beat="1">
+<strong data-i18n="b1Title">02 • KOTAK KENDALI IP67 FREEBOARD ≥ 30 CM</strong>
+<p data-i18n="b1Desc">Elektronik ESP32, ADS1115, dan baterai LiFePO4 dipisah total dari zona basah dengan konektor cepat siap rotasi antar-aset.</p>
+</div>
+<div class="beat-item" data-beat="2">
+<strong data-i18n="b2Title">03 • PEMECAH SATURASI BINER M4a (TANPA SENSOR BARU)</strong>
+<p data-i18n="b2Desc">Saat debit besar menjenuhkan kedua saksi (u = v), indeks hasil genangan puncak Ψₕ mengaudit ulang bukaan terhadap curah hujan &amp; θ₀.</p>
+</div>
+<div class="beat-item" data-beat="3">
+<strong data-i18n="b3Title">04 • GERBANG PEMULIHAN 3-STATUS G = H × E × Q</strong>
+<p data-i18n="b3Desc">Temuan hanya sah ditutup jika hidrologi (H), ekologi 6-dimensi (E), dan kualitas data (Q) seluruhnya Lulus dengan pengesahan PPK.</p>
+</div>
+</div>
+</div>
+<div class="reveal-canvas-card">
+<canvas id="scrollProtoCanvas"></canvas>
+<div class="reveal-hud-tag">
+<span id="revStageName">LAPIS 01 • TAMPAK UTUH</span>
+<span id="revStageCode">SPLIT-HEAD IP67 • 3,3 V I²C</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section id="studio" class="band">
+<div class="wrap">
+<div class="sec-head">
+<div>
+<div class="sec-kicker">
+<span class="stripe-mini"></span>
+<span data-i18n="stKicker">MODUL 03 • STUDIO PROTOTIPE CAD 4D INTERAKTIF</span>
+</div>
+<h2 class="sec-title ghost-4d nothin-touch" data-nothin data-i18n="stTitle">
+Anatomi 3D 360° &amp; Simulasi Waktu Nyata 180 Menit
+</h2>
+</div>
+<p class="sec-lead" data-i18n="stLead">
+Putar 360°, aktifkan putar otomatis, urai seluruh rakitan komponen bernomor (01–08), ganti mode PBR Studio / Rangka CAD / Sinar-X, dan geser sumbu waktu ke-4 untuk menyaksikan dinamika hujan secara langsung.
+</p>
+</div>
+<div class="studio-layout">
+<div class="card viewport-card">
+<div class="viewport-toolbar">
+<div class="tool-group">
+<button class="btn active" id="asmGarden" type="button" data-i18n="asmGarden">Unit A: Taman Hujan</button>
+<button class="btn" id="asmNode" type="button" data-i18n="asmNode">Unit B: Node IP67</button>
+</div>
+<div class="tool-group">
+<button class="btn active" data-render="pbr" type="button">PBR Studio</button>
+<button class="btn" data-render="cad" type="button" data-i18n="modeCad">Rangka CAD</button>
+<button class="btn" data-render="xray" type="button" data-i18n="modeXray">Sinar-X</button>
+</div>
+<div class="tool-group">
+<button class="btn active" id="autoRotateBtn" type="button" data-i18n="autoRotOn">Putar Otomatis: Aktif</button>
+<button class="btn" data-campreset="iso" type="button">Iso</button>
+<button class="btn" data-campreset="top" type="button" data-i18n="camTop">Atas</button>
+<button class="btn" data-campreset="inlet" type="button">Inlet</button>
+<button class="btn" data-campreset="node" type="button">IP67</button>
+<button class="btn" id="resetCamBtn" type="button" data-i18n="resetCam">Reset</button>
+</div>
+</div>
+<div class="viewport-stage" id="viewportStage">
+<canvas id="cad3dCanvas"></canvas>
+<div id="pinLayer"></div>
+<div id="cad2dFallback">
+<span class="badge warn" style="margin-bottom:10px;">MODE CADANGAN 2D (NON-WEBGL)</span>
+<svg viewBox="0 0 640 300" style="width:100%;max-width:560px;height:auto;">
+<rect x="20" y="180" width="600" height="80" fill="#18222c" stroke="#00f0d4" stroke-width="1.5"/>
+<rect x="130" y="130" width="380" height="50" fill="#12312d" stroke="#c8ff2e" stroke-width="1.5"/>
+<rect x="490" y="45" width="90" height="55" rx="6" fill="#0e1620" stroke="#c8ff2e" stroke-width="2"/>
+<text x="535" y="76" fill="#c8ff2e" font-family="monospace" font-size="11" text-anchor="middle">IP67 ≥30cm</text>
+<text x="80" y="162" fill="#ff5c28" font-family="monospace" font-size="11" text-anchor="middle">01 Hulu</text>
+<text x="175" y="162" fill="#00f0d4" font-family="monospace" font-size="11" text-anchor="middle">02 Hilir</text>
+<text x="320" y="226" fill="#eef4f1" font-family="monospace" font-size="12" text-anchor="middle">Media Berpori + Kerikil Drainase + Penguras</text>
+</svg>
+</div>
+</div>
+<div class="viewport-sliders">
+<div class="slider-box">
+<label>
+<span data-i18n="lblExplode">Jarak Urai Komponen (Exploded View)</span>
+<strong id="explodeOut">0%</strong>
+</label>
+<input id="explodeSlider" type="range" min="0" max="100" value="0" />
+</div>
+<div class="slider-box">
+<label>
+<span data-i18n="lblTime4d">Dimensi ke-4: Waktu Hujan (0–180 mnt)</span>
+<strong id="time4dOut">35 mnt</strong>
+</label>
+<div style="display:flex; gap:8px; align-items:center;">
+<button id="play4dBtn" class="btn" type="button" style="padding:4px 10px; font-size:0.68rem;">MAIN</button>
+<input id="time4dSlider" type="range" min="0" max="180" value="35" />
+</div>
+</div>
+</div>
+</div>
+<aside class="card inspector-card">
+<div style="display:flex; justify-content:space-between; align-items:center;">
+<span class="badge lime" id="inspBadge">KOMPONEN 01</span>
+<span class="mono" style="font-size:0.70rem; color:var(--ink-dim);" id="inspUnitTag">UNIT A</span>
+</div>
+<div class="pin-pills" id="pinPills"></div>
+<div>
+<h3 class="card-title" id="inspName">Saksi Aliran Hulu Bertudung</h3>
+<p id="inspDesc" style="margin:0; font-size:0.86rem; color:var(--ink-dim);"></p>
+</div>
+<dl class="spec-dl" id="inspSpecs"></dl>
+<div style="margin-top:auto; padding-top:10px; border-top:1px solid var(--line);">
+<div class="mono" style="font-size:0.68rem; color:var(--ink-dim); margin-bottom:6px;" data-i18n="stCondLbl">KONDISI HIDROLOGIS 4D PADA MODEL 3D:</div>
+<div style="display:grid; grid-template-columns:repeat(2,1fr); gap:6px;" id="cadFaultBtns">
+<button class="btn active" data-cadfault="healthy" type="button" data-i18n="condHealthyShort">Sehat</button>
+<button class="btn danger" data-cadfault="bypass" type="button" data-i18n="condBypassShort">Bypass Inlet</button>
+<button class="btn" data-cadfault="clog" type="button" data-i18n="condClogShort">Media Lambat</button>
+<button class="btn danger" data-cadfault="both" type="button" data-i18n="condBothShort">Gabungan</button>
+</div>
+</div>
+</aside>
+</div>
+</div>
+</section>
+<section id="bode" class="band">
+<div class="wrap">
+<div class="sec-head">
+<div>
+<div class="sec-kicker">
+<span class="stripe-mini"></span>
+<span data-i18n="bodeKicker">MODUL 04 • DOMAIN FREKUENSI &amp; ALUR VERIFIKASI</span>
+</div>
+<h2 class="sec-title ghost-4d nothin-touch" data-nothin data-i18n="bodeTitle">
+Bode Plot Hidrologis &amp; Flowchart Bertingkat M3 → M4a
+</h2>
+</div>
+<p class="sec-lead" data-i18n="bodeLead">
+Geser efisiensi bukaan (η) dan konduktivitas media (K) untuk melihat bagaimana bypass menjatuhkan penguatan secara rata (−10,46 dB) sementara penyumbatan menggeser kutub ke kiri dan memicu lonjakan genangan (+5,0 dB).
+</p>
+</div>
+<div class="grid-2">
+<div class="card">
+<div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:8px;">
+<h3 class="card-title" data-i18n="bodeCardTitle">Small-Signal Bode Plot: Magnitud &amp; Fase</h3>
+<span class="badge" id="bodeModeTag">|H(jω)| dB &amp; ∠H(jω)°</span>
+</div>
+<div class="controls-row">
+<div class="slider-box">
+<label><span data-i18n="slEta">Efisiensi Inlet (η)</span><strong id="bodeEtaOut">0,30</strong></label>
+<input id="bodeEta" type="range" min="0.10" max="0.95" step="0.05" value="0.30" />
+</div>
+<div class="slider-box">
+<label><span data-i18n="slK">Konduktivitas Media (K)</span><strong id="bodeKOut">60 mm/jam</strong></label>
+<input id="bodeK" type="range" min="10" max="75" step="5" value="60" />
+</div>
+</div>
+<div style="display:flex; flex-wrap:wrap; gap:6px; margin-bottom:10px;">
+<button class="btn" data-bodepreset="healthy" type="button" data-i18n="bpHealthy">Sehat (η=0,90)</button>
+<button class="btn active" data-bodepreset="bypass" type="button" data-i18n="bpBypass">Bypass (η=0,30)</button>
+<button class="btn" data-bodepreset="clog" type="button" data-i18n="bpClog">Clogging (K=15)</button>
+<button class="btn danger" data-bodepreset="both" type="button" data-i18n="bpBoth">Gabungan</button>
+</div>
+<div class="canvas-frame">
+<canvas id="bodeCanvas" height="350"></canvas>
+</div>
+<div id="bodeHoverReadout" class="mono" style="margin-top:6px; font-size:0.70rem; color:var(--cyan); text-align:right;">Arahkan kursor pada grafik untuk pembacaan langsung</div>
+<div class="paradox-readout" style="margin-top:10px;">
+<div class="readout-chip">
+<span>DC Gain |H(0)|</span>
+<strong id="bodeDcVal">−10,46 dB</strong>
+</div>
+<div class="readout-chip">
+<span>Δ Gain vs Sehat</span>
+<strong id="bodePondVal" style="color:var(--vermilion);">−9,54 dB</strong>
+</div>
+<div class="readout-chip">
+<span>Cutoff ω_c (−3 dB)</span>
+<strong id="bodeWcVal">0,70 rad/j</strong>
+</div>
+</div>
+<p id="bodeExplain" style="margin:10px 0 0; font-size:0.83rem; color:var(--ink-dim);"></p>
+</div>
+<div class="card">
+<div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:8px;">
+<h3 class="card-title" data-i18n="flowCardTitle">Alur Verifikasi Bertingkat &amp; ISO 5807</h3>
+<div style="display:flex; gap:6px; align-items:center;">
+<button id="isoBwToggle" class="btn" type="button" style="padding:4px 9px; font-size:0.68rem;" data-i18n="isoBwOff">ISO 5807 Hitam-Putih</button>
+<span class="badge lime" id="flowResultBadge">BYPASS TERSATURASI TERDETEKSI</span>
+</div>
+</div>
+<div id="isoBwPanel" style="display:none; margin-top:10px; background:#ffffff; color:#000000; border:1.5px solid #111111; border-radius:8px; padding:12px; overflow-x:auto;">
+<svg viewBox="0 0 540 530" style="width:100%; max-width:540px; height:auto; display:block; margin:0 auto; font-family:'Times New Roman',Georgia,serif;">
+<defs>
+<marker id="bwArr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+<path d="M 0 1 L 10 5 L 0 9 z" fill="#000"/>
+</marker>
+</defs>
+<text x="270" y="16" text-anchor="middle" font-size="11.5" font-weight="bold" fill="#000">DIAGRAM ALIR OPERASIONAL VERIGREEN (STANDAR ISO 5807)</text>
+<line x1="20" y1="24" x2="520" y2="24" stroke="#000" stroke-width="1"/>
+<rect x="135" y="34" width="270" height="26" rx="13" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="270" y="51" text-anchor="middle" font-size="9.5" font-weight="bold" fill="#000">MULAI: Hujan Alami &amp; Limpasan Perkotaan</text>
+<line x1="270" y1="60" x2="270" y2="74" stroke="#000" stroke-width="1.2" marker-end="url(#bwArr)"/>
+<rect x="24" y="76" width="232" height="44" fill="#fff" stroke="#000" stroke-width="1.3"/>
+<rect x="24" y="76" width="232" height="15" fill="#f0f0f0" stroke="#000" stroke-width="0.9"/>
+<text x="140" y="87" text-anchor="middle" font-size="8.5" font-weight="bold" fill="#000">LAPIS 1 (100% Aset, Tanpa Listrik)</text>
+<text x="140" y="106" text-anchor="middle" font-size="8" fill="#000">Skala sedimen forebay + QR Paspor Hijau</text>
+<rect x="284" y="76" width="232" height="44" fill="#fff" stroke="#000" stroke-width="1.3"/>
+<rect x="284" y="76" width="232" height="15" fill="#f0f0f0" stroke="#000" stroke-width="0.9"/>
+<text x="400" y="87" text-anchor="middle" font-size="8.5" font-weight="bold" fill="#000">LAPIS 2 (Split-Head IP67, Freeboard ≥30cm)</text>
+<text x="400" y="106" text-anchor="middle" font-size="8" fill="#000">2 Saksi Hulu–Hilir + VL53L1X + Probe Lembap</text>
+<path d="M 140 120 V 132 H 400 V 120 M 270 132 V 144" fill="none" stroke="#000" stroke-width="1.2" marker-end="url(#bwArr)"/>
+<polygon points="270,146 365,172 270,198 175,172" fill="#fff" stroke="#000" stroke-width="1.4"/>
+<text x="270" y="169" text-anchor="middle" font-size="8.5" font-weight="bold" fill="#000">Data Sahih &amp; Memadai?</text>
+<text x="270" y="180" text-anchor="middle" font-size="7.5" fill="#000">(Validasi Kalibrasi Q)</text>
+<line x1="365" y1="172" x2="398" y2="172" stroke="#000" stroke-width="1.2" marker-end="url(#bwArr)"/>
+<text x="379" y="167" text-anchor="middle" font-size="8" font-weight="bold" fill="#000">Tidak</text>
+<rect x="400" y="152" width="126" height="40" fill="#fff" stroke="#000" stroke-width="1.3" stroke-dasharray="4,2"/>
+<text x="463" y="168" text-anchor="middle" font-size="8.2" font-weight="bold" fill="#000">ABSTAIN (TAHAN)</text>
+<text x="463" y="182" text-anchor="middle" font-size="7.5" fill="#000">Cek sensor / visual</text>
+<line x1="270" y1="198" x2="270" y2="215" stroke="#000" stroke-width="1.2" marker-end="url(#bwArr)"/>
+<text x="278" y="210" font-size="8" font-weight="bold" fill="#000">Ya</text>
+<polygon points="270,217 375,244 270,271 165,244" fill="#fff" stroke="#000" stroke-width="1.4"/>
+<text x="270" y="241" text-anchor="middle" font-size="8.3" font-weight="bold" fill="#000">Saksi Jenuh (u=v)?</text>
+<text x="270" y="252" text-anchor="middle" font-size="7.5" fill="#000">Aktifkan M4a (Ψh) / M4b (Ψd)</text>
+<line x1="375" y1="244" x2="400" y2="244" stroke="#000" stroke-width="1.2" marker-end="url(#bwArr)"/>
+<rect x="402" y="224" width="124" height="40" fill="#f7f7f7" stroke="#000" stroke-width="1.3"/>
+<text x="464" y="240" text-anchor="middle" font-size="8" font-weight="bold" fill="#000">VERIFIKASI M4a/M4b</text>
+<text x="464" y="253" text-anchor="middle" font-size="7.4" fill="#000">Cek Ψh &amp; Durasi Ψd</text>
+<path d="M 464 264 V 278 H 270" fill="none" stroke="#000" stroke-width="1.1"/>
+<line x1="270" y1="271" x2="270" y2="288" stroke="#000" stroke-width="1.2" marker-end="url(#bwArr)"/>
+<rect x="40" y="290" width="212" height="42" fill="#fff" stroke="#000" stroke-width="1.3"/>
+<text x="146" y="306" text-anchor="middle" font-size="8.3" font-weight="bold" fill="#000">Jalur A: Bypass → Dinas PUPR</text>
+<text x="146" y="320" text-anchor="middle" font-size="7.5" fill="#000">Bersihkan kanstin, inlet &amp; forebay</text>
+<rect x="288" y="290" width="212" height="42" fill="#fff" stroke="#000" stroke-width="1.3"/>
+<text x="394" y="306" text-anchor="middle" font-size="8.3" font-weight="bold" fill="#000">Jalur B: Media → Dinas DLH</text>
+<text x="394" y="320" text-anchor="middle" font-size="7.5" fill="#000">Rawat media berpori &amp; flora lokal</text>
+<path d="M 146 283 H 394 M 146 283 V 289 M 394 283 V 289 M 146 332 V 342 H 394 V 332 M 270 342 V 353" fill="none" stroke="#000" stroke-width="1.2" marker-end="url(#bwArr)"/>
+<polygon points="270,355 385,382 270,409 155,382" fill="#fff" stroke="#000" stroke-width="1.4"/>
+<text x="270" y="379" text-anchor="middle" font-size="8.3" font-weight="bold" fill="#000">Gerbang 3-Status G=H×E×Q=1?</text>
+<text x="270" y="390" text-anchor="middle" font-size="7.4" fill="#000">H, Veg ≥70%, Q Lulus + PPK &amp; Mutu Air</text>
+<path d="M 155 382 H 26 V 311 H 38" fill="none" stroke="#000" stroke-width="1.1" marker-end="url(#bwArr)"/>
+<text x="86" y="377" text-anchor="middle" font-size="7.5" font-weight="bold" fill="#000">Belum Pulih</text>
+<line x1="270" y1="409" x2="270" y2="424" stroke="#000" stroke-width="1.2" marker-end="url(#bwArr)"/>
+<path d="M 145 424 H 395 M 145 424 V 433 M 395 424 V 433" fill="none" stroke="#000" stroke-width="1.2" marker-end="url(#bwArr)"/>
+<rect x="26" y="435" width="236" height="44" fill="#fff" stroke="#000" stroke-width="1.4"/>
+<text x="144" y="451" text-anchor="middle" font-size="8.3" font-weight="bold" fill="#000">BUKA KATUP → PANEN (Upanen)</text>
+<text x="144" y="465" text-anchor="middle" font-size="7.4" fill="#000">Pipa Ungu → Tandon 2.000 L (Non-Minum)</text>
+<rect x="278" y="435" width="236" height="44" fill="#fff" stroke="#000" stroke-width="1.3" stroke-dasharray="4,2"/>
+<text x="396" y="451" text-anchor="middle" font-size="8.3" font-weight="bold" fill="#000">FAIL-SAFE → DRAINASE (Udrain)</text>
+<text x="396" y="465" text-anchor="middle" font-size="7.4" fill="#000">Keruh / G=0 / Daya Padam → Buang Aman</text>
+<path d="M 144 479 V 491 H 396 V 479 M 270 491 V 500" fill="none" stroke="#000" stroke-width="1.2" marker-end="url(#bwArr)"/>
+<rect x="145" y="502" width="250" height="22" rx="11" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="270" y="516" text-anchor="middle" font-size="8.8" font-weight="bold" fill="#000">SELESAI: Perbarui Paspor Hijau Publik</text>
+</svg>
+</div>
+<div id="flowInteractivePanel">
+<p style="margin:4px 0 10px; font-size:0.84rem; color:var(--ink-dim);" data-i18n="flowSub">
+Pilih skenario uji badai untuk menelusuri keputusan mesin M4a langkah demi langkah:
+</p>
+<div style="display:flex; flex-wrap:wrap; gap:6px;" id="flowPresetBtns">
+<button class="btn" data-flow="healthy" type="button" data-i18n="flHealthy">1. Sehat</button>
+<button class="btn" data-flow="bypass_clear" type="button" data-i18n="flBypClear">2. Bypass (u&gt;v)</button>
+<button class="btn active" data-flow="bypass_sat" type="button" data-i18n="flBypSat">3. Bypass Saturasi (u=v)</button>
+<button class="btn" data-flow="media" type="button" data-i18n="flMedia">4. Clogging Media</button>
+<button class="btn" data-flow="invalid" type="button" data-i18n="flInvalid">5. Data Tak Sahih</button>
+</div>
+<div class="flow-grid" id="flowGrid">
+<div class="flow-node" id="fn1">
+<div style="display:flex; align-items:center; gap:10px;">
+<span class="step-num">G1</span>
+<div>
+<strong style="font-size:0.84rem;" data-i18n="g1Title">Validitas Data &amp; Ambang Hujan (h ≥ 10 mm / u ≥ 3)</strong>
+<div class="mono" style="font-size:0.72rem; color:var(--ink-dim);" id="fn1Detail">Data sahih • P = 34 mm • u = 7, v = 7</div>
+</div>
+</div>
+<span class="badge" id="fn1Tag">LOLOS</span>
+</div>
+<div class="flow-node" id="fn2">
+<div style="display:flex; align-items:center; gap:10px;">
+<span class="step-num">G2</span>
+<div>
+<strong style="font-size:0.84rem;" data-i18n="g2Title">Rasio Dua Saksi Biner: (v + 0,5) / (u + 0,5) &lt; r*</strong>
+<div class="mono" style="font-size:0.72rem; color:var(--ink-dim);" id="fn2Detail">Rasio = 1,00 ≥ 0,92 → M3 biasa TERLEWAT!</div>
+</div>
+</div>
+<span class="badge" id="fn2Tag">SATURASI</span>
+</div>
+<div class="flow-node" id="fn3">
+<div style="display:flex; align-items:center; gap:10px;">
+<span class="step-num">G3</span>
+<div>
+<strong style="font-size:0.84rem;" data-i18n="g3Title">Pemecah Saturasi M4a: Indeks Genangan Puncak Ψₕ &lt; 0,892</strong>
+<div class="mono" style="font-size:0.72rem; color:var(--ink-dim);" id="fn3Detail">u = v ≥ 3 &amp; P ≥ 16 mm → Ψₕ = 0,48 &lt; 0,892!</div>
+</div>
+</div>
+<span class="badge warn" id="fn3Tag">TERPICU</span>
+</div>
+<div class="flow-node" id="fn4">
+<div style="display:flex; align-items:center; gap:10px;">
+<span class="step-num">G4</span>
+<div>
+<strong style="font-size:0.84rem;" data-i18n="g4Title">Pengosongan Media Bersyarat Kelembapan θ₀ (f &gt; f*)</strong>
+<div class="mono" style="font-size:0.72rem; color:var(--ink-dim);" id="fn4Detail">f = 0,41 ≤ 0,828 (media normal)</div>
+</div>
+</div>
+<span class="badge" id="fn4Tag">NORMAL</span>
+</div>
+<div class="flow-node" id="fn5">
+<div style="display:flex; align-items:center; gap:10px;">
+<span class="step-num">G5</span>
+<div>
+<strong style="font-size:0.84rem;" data-i18n="g5Title">Konfirmasi 2-dari-3 Hujan → Tiket PUPR/DLH → Gerbang H·E·Q</strong>
+<div class="mono" style="font-size:0.72rem; color:var(--ink-dim);" id="fn5Detail">Eskalasi audit bukaan kanstin (PUPR)</div>
+</div>
+</div>
+<span class="badge warn" id="fn5Tag">AUDIT</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section id="audit" class="band">
+<div class="wrap">
+<div class="sec-head">
+<div>
+<div class="sec-kicker">
+<span class="stripe-mini"></span>
+<span data-i18n="audKicker">MODUL 05 • AUDIT PER KELAS &amp; NERACA MASSA</span>
+</div>
+<h2 class="sec-title ghost-4d nothin-touch" data-nothin data-i18n="audTitle">
+Kejujuran Ilmiah di Balik Angka Agregat &amp; Simulator 180 Menit
+</h2>
+</div>
+<p class="sec-lead" data-i18n="audLead">
+Audit 50.000 skenario membuka celah saturasi M3 (47,31% gangguan masuk terlewat dengan 1.145/1.171 bernilai u = v) dan membuktikan bagaimana M4a menutupnya tanpa perangkat keras tambahan.
+</p>
+</div>
+<div class="grid-2">
+<div class="card">
+<div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:8px; margin-bottom:10px;">
+<h3 class="card-title" data-i18n="audCard1">Evaluasi M1 – M4b per Jenis Gangguan</h3>
+<div style="display:flex; gap:5px;" id="datasetBtns">
+<button class="btn active" data-ds="nominal" type="button" style="padding:5px 9px; font-size:0.68rem;">Nominal (10k)</button>
+<button class="btn" data-ds="stress" type="button" style="padding:5px 9px; font-size:0.68rem;">Stres (0,75×)</button>
+<button class="btn" data-ds="five_seed" type="button" style="padding:5px 9px; font-size:0.68rem;">5-Benih (50k)</button>
+</div>
+</div>
+<div class="canvas-frame">
+<canvas id="auditBarCanvas" height="235"></canvas>
+</div>
+<div class="tbl-wrap">
+<table class="eng-table" id="auditTable">
+<thead>
+<tr>
+<th>Metode</th>
+<th>FN Total</th>
+<th>FN Inlet</th>
+<th>FN Media</th>
+<th>FP Sehat</th>
+<th>Akurasi*</th>
+</tr>
+</thead>
+<tbody></tbody>
+</table>
+</div>
+</div>
+<div class="card">
+<div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:8px;">
+<h3 class="card-title" data-i18n="satCardTitle">Laboratorium Saturasi Saksi Biner</h3>
+<span class="badge warn">p = 1 − exp(−Q/500)</span>
+</div>
+<div class="controls-row">
+<div class="slider-box">
+<label><span data-i18n="slQup">Debit Hulu (Q_hulu)</span><strong id="satQOut">5.000 L/jam</strong></label>
+<input id="satQ" type="range" min="300" max="5500" step="100" value="5000" />
+</div>
+<div class="slider-box">
+<label><span data-i18n="slSatEta">Fraksi Masuk Bukaan (η)</span><strong id="satEtaOut">40% (60% lolos)</strong></label>
+<input id="satEta" type="range" min="15" max="100" step="5" value="40" />
+</div>
+</div>
+<div class="canvas-frame">
+<canvas id="satCanvas" height="235"></canvas>
+</div>
+<div class="paradox-readout" style="margin-top:10px;">
+<div class="readout-chip">
+<span>Biner M3 (Hulu vs Hilir)</span>
+<strong id="satBinVal" style="color:var(--vermilion);">100,0% vs 98,2%</strong>
+</div>
+<div class="readout-chip">
+<span>Durasi M4b (Q₀=2.800)</span>
+<strong id="satDurVal" style="color:var(--cyan);">83,2% vs 51,0%</strong>
+</div>
+<div class="readout-chip">
+<span data-i18n="satDiagLbl">Status Diskriminasi</span>
+<strong id="satStatusVal" style="color:var(--amber);">Tersaturasi → M4a</strong>
+</div>
+</div>
+</div>
+</div>
+<div class="card" style="margin-top:18px;">
+<div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:10px;">
+<div>
+<h3 class="card-title" data-i18n="phyTitle">Simulator Neraca Air Dua Simpanan (0 – 180 Menit, Paritas Python)</h3>
+<span class="mono" style="font-size:0.74rem; color:var(--cyan);" id="phyMassBadge">Residu Konservasi Massa ε = 0,00 × 10⁻¹² L</span>
+</div>
+<div style="display:flex; gap:8px;">
+<button id="exportCsvBtn" class="btn" type="button" data-i18n="btnCsv">Unduh CSV</button>
+<button id="exportJsonBtn" class="btn" type="button" data-i18n="btnJson">Unduh JSON</button>
+</div>
+</div>
+<div class="controls-row">
+<div class="slider-box">
+<label><span data-i18n="pRain">Curah Hujan (mm)</span><strong id="pRainOut">34 mm</strong></label>
+<input id="pRain" type="range" min="8" max="60" value="34" />
+</div>
+<div class="slider-box">
+<label><span data-i18n="pCatch">Luas Tangkapan (m²)</span><strong id="pCatchOut">100 m²</strong></label>
+<input id="pCatch" type="range" min="40" max="160" step="5" value="100" />
+</div>
+<div class="slider-box">
+<label><span data-i18n="pArea">Luas Taman (m²)</span><strong id="pAreaOut">10 m²</strong></label>
+<input id="pArea" type="range" min="5" max="20" value="10" />
+</div>
+<div class="slider-box">
+<label><span data-i18n="pEta">Efisiensi Inlet η</span><strong id="pEtaOut">0,30</strong></label>
+<input id="pEta" type="range" min="0.15" max="1.00" step="0.05" value="0.30" />
+</div>
+<div class="slider-box">
+<label><span data-i18n="pK">Laju Media K (mm/j)</span><strong id="pKOut">60 mm/j</strong></label>
+<input id="pK" type="range" min="8" max="75" value="60" />
+</div>
+<div class="slider-box">
+<label><span data-i18n="pTheta">Kelembapan Awal θ₀</span><strong id="pThetaOut">0,35</strong></label>
+<input id="pTheta" type="range" min="0.08" max="0.92" step="0.02" value="0.35" />
+</div>
+</div>
+<div class="canvas-frame">
+<canvas id="phyCanvas" height="240"></canvas>
+</div>
+<div class="kpi-strip" style="margin-top:12px;">
+<div class="kpi-box">
+<div class="kpi-label" data-i18n="phIn">Total Masukan Air</div>
+<div class="kpi-val mono" id="phInVal" style="font-size:1.3rem;">3.400 L</div>
+</div>
+<div class="kpi-box">
+<div class="kpi-label" data-i18n="phByp">Bypass + Luapan (L)</div>
+<div class="kpi-val mono" id="phBypVal" style="font-size:1.3rem; color:var(--vermilion);">2.142 L</div>
+</div>
+<div class="kpi-box">
+<div class="kpi-label" data-i18n="phPeak">Genangan Puncak / Ψₕ</div>
+<div class="kpi-val mono" id="phPeakVal" style="font-size:1.3rem; color:var(--cyan);">72 mm</div>
+</div>
+<div class="kpi-box">
+<div class="kpi-label" data-i18n="phVerdict">Keputusan M4a</div>
+<div class="kpi-val mono" id="phVerdictVal" style="font-size:1.1rem; color:var(--amber);">INDIKASI INLET</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section id="economics" class="band">
+<div class="wrap">
+<div class="sec-head">
+<div>
+<div class="sec-kicker">
+<span class="stripe-mini"></span>
+<span data-i18n="ecoKicker">MODUL 06 • EKONOMI KEPUTUSAN, LCC &amp; TATA KELOLA</span>
+</div>
+<h2 class="sec-title ghost-4d nothin-touch" data-nothin data-i18n="ecoTitle">
+Simulator Beban Inspeksi, LCC 5 Tahun &amp; Gerbang 3-Status
+</h2>
+</div>
+<p class="sec-lead" data-i18n="ecoLead">
+Uji sensitivitas prevalensi gangguan, rasio biaya kesalahan, dan tingkat diskonto 5 tahun — lalu simulasikan penguncian serta pembatalan otomatis Gerbang Pemulihan G = H × E × Q.
+</p>
+</div>
+<div class="grid-2">
+<div class="card">
+<div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:8px;">
+<h3 class="card-title" data-i18n="costTitle">Simulator Beban Inspeksi (1.000 Kejadian)</h3>
+<button id="voteToggle" class="btn" type="button" style="padding:5px 10px; font-size:0.68rem;" data-i18n="voteOff">Konfirmasi 2-dari-3: Mati</button>
+</div>
+<div class="controls-row">
+<div class="slider-box">
+<label><span data-i18n="slPrev">Prevalensi Gangguan (π)</span><strong id="prevOut">10%</strong></label>
+<input id="prevSlider" type="range" min="1" max="50" value="10" />
+</div>
+<div class="slider-box">
+<label><span data-i18n="slRatio">Rasio Rugi C_FN / C_FP</span><strong id="ratioOut">3,5×</strong></label>
+<input id="ratioSlider" type="range" min="0.2" max="10.0" step="0.1" value="3.5" />
+</div>
+</div>
+<div class="canvas-frame">
+<canvas id="costCanvas" height="225"></canvas>
+</div>
+<div class="tbl-wrap">
+<table class="eng-table" id="costTable">
+<thead>
+<tr>
+<th>Metode</th>
+<th>Luput (FN)</th>
+<th>Alarm Keliru</th>
+<th>Total Alarm</th>
+<th>PPV</th>
+<th>Biaya Relatif</th>
+</tr>
+</thead>
+<tbody></tbody>
+</table>
+</div>
+</div>
+<div class="card">
+<div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:8px;">
+<h3 class="card-title" data-i18n="lccTitle">Biaya Siklus Hidup 5 Tahun Terdiskonto (LCC)</h3>
+<span class="badge lime">KLASTER 10 TAMAN</span>
+</div>
+<div class="controls-row">
+<div class="slider-box">
+<label><span data-i18n="slDisc">Tingkat Diskonto Tahunan (r)</span><strong id="discOut">6,0%</strong></label>
+<input id="discSlider" type="range" min="2" max="12" step="0.5" value="6" />
+</div>
+</div>
+<div class="canvas-frame">
+<canvas id="lccCanvas" height="225"></canvas>
+</div>
+<div class="tbl-wrap">
+<table class="eng-table" id="lccTable">
+<thead>
+<tr>
+<th>Skenario Asumsi*</th>
+<th>Modal C₀</th>
+<th>Op. Ct/th</th>
+<th>LCC (Rp jt)</th>
+<th>vs Reaktif</th>
+</tr>
+</thead>
+<tbody></tbody>
+</table>
+</div>
+</div>
+</div>
+<div class="grid-2" style="margin-top:18px;">
+<div class="card">
+<div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:8px;">
+<h3 class="card-title" data-i18n="teaTitle">Peta Daerah Kelayakan 2D (Feasibility Envelope)</h3>
+<span class="badge lime" id="teaZoneBadge">ZONA 1: OPTIMAL 10 ASET</span>
+</div>
+<div class="controls-row">
+<div class="slider-box">
+<label><span data-i18n="slCrehab">Biaya Rehab Satuan (C_rehab)</span><strong id="teaCrehabOut">Rp7,5 jt</strong></label>
+<input id="teaCrehab" type="range" min="2.0" max="10.0" step="0.5" value="7.5" />
+</div>
+<div class="slider-box">
+<label><span data-i18n="slNprev">Rehab Dicegah / 10 Aset (5 Th)</span><strong id="teaNprevOut">4,0 aset</strong></label>
+<input id="teaNprev" type="range" min="0.5" max="8.0" step="0.5" value="4.0" />
+</div>
+</div>
+<div class="canvas-frame">
+<canvas id="teaCanvas" height="230"></canvas>
+</div>
+<p id="teaVerdict" style="margin:10px 0 0; font-size:0.83rem; color:var(--ink-dim);"></p>
+</div>
+<div class="card">
+<div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:8px;">
+<h3 class="card-title" data-i18n="bioTitle">Modul Bio-Harvest &amp; Uji Katup Fail-Safe</h3>
+<span class="badge" id="bioValveBadge" style="border-color:#a855f7; color:#c084fc;">PANEN AKTIF → PIPA UNGU</span>
+</div>
+<p style="margin:4px 0 10px; font-size:0.82rem; color:var(--ink-dim);" data-i18n="bioSub">
+Berbasis iklim aktual Kota Malang 2025 (2.506,5 mm; Nov 476,9 mm vs Jul 3,8 mm — kontras 125×) &amp; Permenkes RI No. 2/2023. Uji pemutusan daya atau kekeruhan tinggi:
+</p>
+<div style="display:flex; flex-wrap:wrap; gap:6px; margin-bottom:10px;">
+<button id="bioPowerBtn" class="btn active" type="button" data-i18n="bioPowOn">Daya Listrik: AKTIF</button>
+<button id="bioGateBtn" class="btn active" type="button" data-i18n="bioGateOn">Gerbang G: LULUS (1)</button>
+<button id="bioFlushBtn" class="btn active" type="button" data-i18n="bioFlushOn">First-Flush: DIBUANG</button>
+</div>
+<div class="controls-row">
+<div class="slider-box">
+<label><span data-i18n="slTurb">Kekeruhan Keluaran (NTU)</span><strong id="bioTurbOut">3,0 NTU (Aman)</strong></label>
+<input id="bioTurb" type="range" min="1" max="25" step="0.5" value="3" />
+</div>
+<div class="slider-box">
+<label><span data-i18n="slRainYr">Batas Hujan Tahunan (mm/th)</span><strong id="bioRainOut">1.800 mm/th</strong></label>
+<input id="bioRain" type="range" min="1200" max="2600" step="50" value="1800" />
+</div>
+</div>
+<div class="canvas-frame">
+<canvas id="bioCanvas" height="145"></canvas>
+</div>
+<div class="paradox-readout" style="margin-top:10px;">
+<div class="readout-chip">
+<span data-i18n="bioYieldLbl">Panen Non-Minum (25%)</span>
+<strong id="bioYieldVal" style="color:#c084fc;">40,5 m³/th</strong>
+</div>
+<div class="readout-chip">
+<span data-i18n="bioSaveLbl">Hemat vs OPEX Rp300 rb</span>
+<strong id="bioSaveVal" style="color:var(--lime);">Rp284–405 rb/th</strong>
+</div>
+<div class="readout-chip">
+<span data-i18n="bioRouteLbl">Jalur Keluaran D_k</span>
+<strong id="bioRouteVal" style="color:#c084fc;">Upanen (Tandon)</strong>
+</div>
+</div>
+</div>
+</div>
+<div class="card" style="margin-top:18px;">
+<div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:10px;">
+<div>
+<h3 class="card-title" data-i18n="gateTitle">Gerbang Pemulihan 3-Status: G = H × E × Q &amp; Audit Ekologi 6-Dimensi</h3>
+<p style="margin:0; font-size:0.84rem; color:var(--ink-dim);" data-i18n="gateSub">
+Pengesahan PPK terkunci sampai H, E, dan Q seluruhnya Lulus. Jika bukti memburuk setelah pengesahan, status penutupan otomatis dibatalkan!
+</p>
+</div>
+<span class="badge" id="gateEqBadge">G = 0 (TERKUNCI)</span>
+</div>
+<div class="gate-grid">
+<div class="gate-box">
+<div class="mono" style="font-size:0.72rem; color:var(--cyan);">H • BUKTI HIDROLOGIS</div>
+<p style="margin:6px 0 0; font-size:0.80rem; color:var(--ink-dim);" data-i18n="gHDesc">Uji ulang pengosongan &amp; indeks Ψₕ pada kejadian hujan dan θ₀ sebanding.</p>
+<div class="gate-states" data-gate="H">
+<button data-val="pass" class="st-pass" type="button" data-i18n="stPass">Lulus</button>
+<button data-val="fail" type="button" data-i18n="stFail">Gagal</button>
+<button data-val="unk" type="button" data-i18n="stUnk">Belum</button>
+</div>
+</div>
+<div class="gate-box">
+<div class="mono" style="font-size:0.72rem; color:var(--lime);">E • AUDIT EKOLOGI 6-DIMENSI</div>
+<p style="margin:6px 0 0; font-size:0.80rem; color:var(--ink-dim);" data-i18n="gEDesc">Tutupan flora hidup, stabilitas erosi, sedimen forebay, &amp; keragaman habitat lokal.</p>
+<div class="gate-states" data-gate="E">
+<button data-val="pass" type="button" data-i18n="stPass">Lulus</button>
+<button data-val="fail" type="button" data-i18n="stFail">Gagal</button>
+<button data-val="unk" class="st-unk" type="button" data-i18n="stUnk">Belum</button>
+</div>
+</div>
+<div class="gate-box">
+<div class="mono" style="font-size:0.72rem; color:var(--amber);">Q • KUALITAS DATA &amp; AKSES</div>
+<p style="margin:6px 0 0; font-size:0.80rem; color:var(--ink-dim);" data-i18n="gQDesc">Kelengkapan log bertanda waktu, foto titik tetap sahih, &amp; keselamatan jalur pejalan.</p>
+<div class="gate-states" data-gate="Q">
+<button data-val="pass" class="st-pass" type="button" data-i18n="stPass">Lulus</button>
+<button data-val="fail" type="button" data-i18n="stFail">Gagal</button>
+<button data-val="unk" type="button" data-i18n="stUnk">Belum</button>
+</div>
+</div>
+</div>
+<div class="gate-banner" id="gateBanner">
+<div>
+<strong id="gateStatusTitle" style="display:block; font-size:0.95rem;">TEMUAN BELUM DAPAT DITUTUP</strong>
+<span id="gateStatusMsg" style="font-size:0.82rem; color:var(--ink-dim);">Setel H, E, dan Q ke status Lulus untuk membuka kunci pengesahan PPK.</span>
+</div>
+<button id="approveGateBtn" class="btn primary" type="button" disabled data-i18n="btnApprove">Sahkan Penutupan (PPK)</button>
+</div>
+<div class="grid-3" style="margin-top:16px;">
+<div class="gate-box">
+<div class="mono" style="font-size:0.70rem; color:var(--cyan);" data-i18n="pas1Title">PASPOR ASET • PELENGKAP IHBI</div>
+<p style="margin:6px 0 0; font-size:0.82rem; color:var(--ink-dim);" data-i18n="pas1Body">Status hidrologi, vegetasi, sedimen, dan log bukti disajikan terpisah (bukan satu skor komposit) agar kerusakan ekologi tak pernah tersamar.</p>
+</div>
+<div class="gate-box">
+<div class="mono" style="font-size:0.70rem; color:var(--vermilion);" data-i18n="pas2Title">PEMISAHAN WEWENANG • PUPR &amp; DLH</div>
+<p style="margin:6px 0 0; font-size:0.82rem; color:var(--ink-dim);" data-i18n="pas2Body">Youth Green Auditors menyusun bukti independen; PPK merutekan tiket bukaan/forebay ke Dinas PUPR serta media/vegetasi ke Dinas DLH.</p>
+</div>
+<div class="gate-box">
+<div class="mono" style="font-size:0.70rem; color:var(--lime);" data-i18n="pas3Title">PAGU LAB Rp2,60 JT • SDGs</div>
+<p style="margin:6px 0 0; font-size:0.82rem; color:var(--ink-dim);" data-i18n="pas3Body">2 unit lab lengkap (ESP32, VL53L1X, ADS1115, 4 saksi, wadah, cincin uji) senilai Rp2.600.000. Mendukung SDGs 11.5, 13.1, 6.6, 15.9, 4.7 &amp; 17.17.</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section id="defense" class="band">
+<div class="wrap">
+<div class="sec-head">
+<div>
+<div class="sec-kicker">
+<span class="stripe-mini"></span>
+<span data-i18n="defKicker">MODUL 07 • KONSOL PERTAHANAN SIDANG DEWAN JURI</span>
+</div>
+<h2 class="sec-title ghost-4d nothin-touch" data-nothin data-i18n="defTitle">
+Tujuh Pertanyaan Kritis Juri &amp; Jawaban Berbasis Bukti
+</h2>
+</div>
+<p class="sec-lead" data-i18n="defLead">
+Setiap kritik paling tajam—dari validitas linearisasi Bode hingga saturasi biner, korelasi galat 2-dari-3, risiko air jalan raya, dan kekakuan APBD—telah dijawab terbuka dengan bukti numerik langsung.
+</p>
+</div>
+<div class="qa-grid" id="qaGrid"></div>
+</div>
+</section>
+</main>
+<footer class="site-footer">
+<div class="wrap footer-grid">
+<div>
+<strong style="font-family:var(--font-display); font-size:1.1rem; letter-spacing:0.08em;">VERIGREEN</strong>
+<p style="margin:6px 0 0;" data-i18n="footDesc">
+Prototipe demonstrasi lokal luring untuk Insightnovation Essay Competition (IEC) ESCAPE UI 2026. Tidak dipublikasikan secara daring demi kepatuhan orisinalitas karya.
+</p>
+</div>
+<div class="mono" style="font-size:0.76rem;">
+<div style="color:var(--lime); margin-bottom:6px;">TIM A A A ANOOOOO</div>
+<div>Muhammad Raiz Belyaa (245150307111055)</div>
+<div>Bimo Satrio (245150307111060)</div>
+<div>Ferry Rizky Kurniawan (245150307111051)</div>
+<div style="margin-top:4px; color:var(--ink-faint);">Teknik Komputer • Universitas Brawijaya</div>
+</div>
+<div class="mono" style="font-size:0.74rem;">
+<div style="color:var(--cyan); margin-bottom:6px;" data-i18n="footVerify">KETERLACAKAN KOMPUTASIONAL</div>
+<div>verigreen_audit_v2.py • 50.000 Skenario</div>
+<div>Galat Konservasi Massa: 2,73 × 10⁻¹² L</div>
+<div>Three.js r128 Tertanam Luring Penuh</div>
+</div>
+</div>
+</footer>
+<aside class="crt-dock" id="crtDock" aria-label="Mini Hydro Oscilloscope">
+<div class="crt-head">
+<span>CRT HYDRO-SCOPE</span>
+<button id="crtToggleBtn" type="button">−</button>
+</div>
+<div class="crt-body">
+<div class="crt-screen">
+<canvas id="crtCanvas" width="248" height="92"></canvas>
+</div>
+<div class="crt-modes">
+<button class="active" data-crt="healthy" type="button">SEHAT</button>
+<button data-crt="bypass" type="button">BYPASS</button>
+<button data-crt="clog" type="button">CLOG</button>
+</div>
+</div>
+</aside>
+<script src="https://cdn.jsdelivr.net/npm/three@0.128.0/build/three.min.js" crossorigin="anonymous"></script>
+<script>if (!window.THREE) { document.write('<script src="./vendor_three_r128.js"><\/script>'); }</script>
+<script src="./src/engine_3d.js"></script>
+<script src="./src/app.js"></script>
+</body>
+</html>

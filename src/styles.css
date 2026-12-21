@@ -494,8 +494,8 @@ section.band {
   gap: 6px;
   font-family: var(--font-mono);
   font-size: 0.70rem;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  text-transform: none;
   padding: 4px 10px;
   border-radius: 999px;
   border: 1px solid var(--line);
@@ -513,8 +513,8 @@ section.band {
   color: var(--ink);
   font-family: var(--font-mono);
   font-size: 0.76rem;
-  letter-spacing: 0.06em;
-  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  text-transform: none;
   padding: 10px 15px;
   border-radius: var(--radius-sm);
   cursor: pointer;
@@ -560,9 +560,9 @@ section.band {
   align-items: center;
 }
 .hero-brand-display {
-  font-size: clamp(1.92rem, 4.1vw, 3.8rem);
+  font-size: clamp(1.72rem, 3.35vw, 3.05rem);
   white-space: nowrap;
-  margin: 8px 0 8px;
+  margin: 8px 0 10px;
   display: block;
 }
 .hero-question {
@@ -626,10 +626,10 @@ section.band {
 .readout-chip span {
   display: block;
   font-family: var(--font-mono);
-  font-size: 0.64rem;
+  font-size: 0.65rem;
   color: var(--ink-dim);
-  text-transform: uppercase;
-  letter-spacing: 0.08em;
+  text-transform: none;
+  letter-spacing: 0.04em;
 }
 .readout-chip strong {
   font-family: var(--font-mono);
@@ -1110,6 +1110,7 @@ table.eng-table tbody tr:last-child td { border-bottom: 1.5px solid var(--ink); 
   transition: transform 0.25s ease;
 }
 [data-theme="light"] .crt-dock { background: rgba(20, 26, 30, 0.95); color: #eef4f1; }
+.crt-dock.minimized { width: 184px; }
 .crt-dock.minimized .crt-body { display: none; }
 .crt-head {
   display: flex;

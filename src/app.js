@@ -174,7 +174,7 @@
       pas1Title: 'PASPOR ASET • PELENGKAP IHBI', pas1Body: 'Status hidrologi, vegetasi, sedimen, dan log bukti disajikan terpisah (bukan satu skor komposit) agar kerusakan ekologi tak pernah tersamar.',
       pas2Title: 'PEMISAHAN WEWENANG • PUPR & DLH', pas2Body: 'Youth Green Auditors menyusun bukti independen; PPK merutekan tiket bukaan/forebay ke Dinas PUPR serta media/vegetasi ke Dinas DLH.',
       pas3Title: 'PAGU LAB Rp2,60 JT • SDGs', pas3Body: '2 unit lab lengkap (ESP32, VL53L1X, ADS1115, 4 saksi, wadah, cincin uji) senilai Rp2.600.000. Mendukung SDGs 11.5, 13.1, 6.6, 15.9, 4.7 & 17.17.',
-      footDesc: 'Prototipe demonstrasi lokal luring untuk Insightnovation Essay Competition (IEC) ESCAPE UI 2026. Tidak dipublikasikan secara daring demi kepatuhan orisinalitas karya.',
+      footDesc: 'Prototipe demonstrasi interaktif untuk Insightnovation Essay Competition (IEC) ESCAPE UI 2026. Seluruh nilai metrik terhubung langsung pada audit Python 50.000 skenario.',
       footVerify: 'KETERLACAKAN KOMPUTASIONAL'
     },
     en: {
@@ -245,7 +245,7 @@
       pas1Title: 'ASSET PASSPORT • IHBI COMPLEMENT', pas1Body: 'Hydrology, flora, sediment, and proof logs stay strictly separated (never a single composite score) so ecological decay cannot hide.',
       pas2Title: 'SEPARATION OF DUTIES • PUPR & DLH', pas2Body: 'Youth Green Auditors compile independent evidence; facility managers route curb/forebay tickets to PUPR and media/flora to DLH.',
       pas3Title: 'LAB BUDGET Rp2.60M • SDGs', pas3Body: '2 complete lab units (ESP32, VL53L1X, ADS1115, 4 witnesses, basins, ring kit) at Rp2,600,000. Supports SDGs 11.5, 13.1, 6.6, 15.9, 4.7 & 17.17.',
-      footDesc: 'Offline local interactive prototype for Insightnovation Essay Competition (IEC) ESCAPE UI 2026. Kept private to comply with originality rules.',
+      footDesc: 'Interactive engineering prototype for Insightnovation Essay Competition (IEC) ESCAPE UI 2026. All metrics trace directly to the 50,000-scenario Python audit.',
       footVerify: 'COMPUTATIONAL TRACEABILITY'
     }
   };
